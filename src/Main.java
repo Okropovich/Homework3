@@ -142,32 +142,32 @@ public class Main {
 
 
 
-                int mariaEmployeeSalary = 67760;
-                int denisEmployeeSalary = 83690;
-                int kristinaEmployeeSalary = 76230;
+        int mariaEmployeeSalary = 67760;
+        int denisEmployeeSalary = 83690;
+        int kristinaEmployeeSalary = 76230;
 
 
-                double newMariaEmployeeSalary = mariaEmployeeSalary * 1.10;
-                double newDenisEmployeeSalary = denisEmployeeSalary * 1.10;
-                double newKristinaEmployeeSalary = kristinaEmployeeSalary * 1.10;
+        double newMariaEmployeeSalary = mariaEmployeeSalary * 1.10;
+        double newDenisEmployeeSalary = denisEmployeeSalary * 1.10;
+        double newKristinaEmployeeSalary = kristinaEmployeeSalary * 1.10;
 
 
-                double mariaAnnualBefore = mariaEmployeeSalary * 12;
-                double mariaAnnualAfter = newMariaEmployeeSalary * 12;
-                double mariaAnnualDifference = mariaAnnualAfter - mariaAnnualBefore;
+        double mariaAnnualBefore = mariaEmployeeSalary * 12;
+        double mariaAnnualAfter = newMariaEmployeeSalary * 12;
+        double mariaAnnualDifference = mariaAnnualAfter - mariaAnnualBefore;
 
-                double denisAnnualBefore = denisEmployeeSalary * 12;
-                double denisAnnualAfter = newDenisEmployeeSalary * 12;
-                double denisAnnualDifference = denisAnnualAfter - denisAnnualBefore;
+        double denisAnnualBefore = denisEmployeeSalary * 12;
+        double denisAnnualAfter = newDenisEmployeeSalary * 12;
+        double denisAnnualDifference = denisAnnualAfter - denisAnnualBefore;
 
-                double kristinaAnnualBefore = kristinaEmployeeSalary * 12;
-                double kristinaAnnualAfter = newKristinaEmployeeSalary * 12;
-                double kristinaAnnualDifference = kristinaAnnualAfter - kristinaAnnualBefore;
+        double kristinaAnnualBefore = kristinaEmployeeSalary * 12;
+        double kristinaAnnualAfter = newKristinaEmployeeSalary * 12;
+        double kristinaAnnualDifference = kristinaAnnualAfter - kristinaAnnualBefore;
 
-                // Выводим результаты в консоль
-                System.out.println("Маша теперь получает " + newMariaEmployeeSalary + " рублей. Годовой доход вырос на " + mariaAnnualDifference + " рублей.");
-                System.out.println("Денис теперь получает " + newDenisEmployeeSalary + " рублей. Годовой доход вырос на " + denisAnnualDifference + " рублей.");
-                System.out.println("Кристина теперь получает " + newKristinaEmployeeSalary + " рублей. Годовой доход вырос на " + kristinaAnnualDifference + " рублей.");
+
+        System.out.println("Маша теперь получает " + newMariaEmployeeSalary + " рублей. Годовой доход вырос на " + mariaAnnualDifference + " рублей.");
+        System.out.println("Денис теперь получает " + newDenisEmployeeSalary + " рублей. Годовой доход вырос на " + denisAnnualDifference + " рублей.");
+        System.out.println("Кристина теперь получает " + newKristinaEmployeeSalary + " рублей. Годовой доход вырос на " + kristinaAnnualDifference + " рублей.");
             }
         }
 
