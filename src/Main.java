@@ -24,7 +24,7 @@ public class Main {
         float number2 = 2.786F;
         short number3 = 569;
         int number4 = -159;
-        long number5 = 27897L ;
+        int number5 = 27897;
         byte number6 = 67;
 
         System.out.println(number);
@@ -63,17 +63,9 @@ public class Main {
         byte brownPaint = 1;
         int oneClassWhite = whitePaint * 2;
         int oneClassBrown = brownPaint * 4;
-        int oneClassAllPaint = oneClassBrown + oneClassWhite;
-
-        System.out.println(repairSchoolPaint / oneClassAllPaint);
-        System.out.println(whitePaint * 2);
-        System.out.println(brownPaint * 4);
-
-        int sumAllClass = 20;//всего классов
-        int sumAllWhitePaintClass = 2;//на один класс белой краски
-        int sumAllBrownPaintClass = 4;//на один класс коричневой краски
-        int sumAllWhitePaintSchool = sumAllClass*sumAllWhitePaintClass;
-        int sumAllBrownPaintSchool = sumAllClass*sumAllBrownPaintClass;
+        int sumAllClass = repairSchoolPaint / (oneClassWhite + oneClassBrown);//всего классов
+        int sumAllWhitePaintSchool = sumAllClass * oneClassWhite;
+        int sumAllBrownPaintSchool = sumAllClass * oneClassBrown;
 
         System.out.println("В школе, где " + sumAllClass + " классов ,нужно " + sumAllWhitePaintSchool + " банок белой краски и " + sumAllBrownPaintSchool + " банок коричневой краски.");
 
@@ -103,8 +95,7 @@ public class Main {
         int milk = milkOne+milkTwo;
         int iceCream = iceCream2 + iceCream1;
         int shakeCocktailGrams = banana + milk + eggs + iceCream;
-        int shakeCocktailKg = shakeCocktailGrams / 1000;
-
+        float shakeCocktailKg = shakeCocktailGrams / 1000f;
         System.out.println(shakeCocktailGrams + " граммы ");
         System.out.println(shakeCocktailKg + " кг ");
 
