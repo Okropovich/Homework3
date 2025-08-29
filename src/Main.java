@@ -24,7 +24,7 @@ public class Main {
         float number2 = 2.786F;
         short number3 = 569;
         int number4 = -159;
-        char number5 = 27897;//Для разнообразия добавил символ)
+        long number5 = 27897L ;
         byte number6 = 67;
 
         System.out.println(number);
@@ -41,21 +41,19 @@ public class Main {
         int teacherLp = 23;
         int teacherAs = 27;
         int teacherEa = 30;
-
+        int allStudent = teacherEa+teacherAs+teacherLp;
         int allTeacherBuyPeaper = 480;
-        System.out.println(teacherLp + teacherAs + teacherEa);
-        int allStudent = 80;
         System.out.println("На каждого ученика рассчитано " + (allTeacherBuyPeaper / allStudent) + " листов бумаги");
 
         //Задача 4
 
-        short makeBottleTwoMinute = 16;//за две минуты
-        System.out.println("Количество бутылок на 1 минуту " + (makeBottleTwoMinute / 2));
-        short makeBottleOneMinute = 8;
-        System.out.println("Количество бутылок за 20 минут " + (8 * 20));
-        System.out.println("Количество бутылок за 24 часа " + ((60 * 8) * 24));
-        long makeBottleTwentyFourHours = 11520;
-        System.out.println("Количество бутылок за 72 часа " + (makeBottleTwentyFourHours * 3));
+        int makeBottleTwoMinute = 16;//за две минуты+
+        int makeBottleOneMinute = makeBottleTwoMinute/2;
+        System.out.println("Количество бутылок за 20 минут " + (makeBottleOneMinute * 20));
+        int makeBottleOneHours = makeBottleOneMinute * 60;
+        int makeBottleTwentyFourHours = makeBottleOneHours *24;
+        System.out.println("Количество бутылок за 24 часа " + makeBottleTwentyFourHours);
+        System.out.println("Количество бутылок за 72 часа " +  (makeBottleTwentyFourHours * 3));
         System.out.println("Количество бутылок за 720 часа " + (makeBottleTwentyFourHours * 30));
 
 
@@ -74,11 +72,9 @@ public class Main {
         int sumAllClass = 20;//всего классов
         int sumAllWhitePaintClass = 2;//на один класс белой краски
         int sumAllBrownPaintClass = 4;//на один класс коричневой краски
-        int sumAllWhitePaintSchool;
-        int sumAllBrownPaintSchool;
+        int sumAllWhitePaintSchool = sumAllClass*sumAllWhitePaintClass;
+        int sumAllBrownPaintSchool = sumAllClass*sumAllBrownPaintClass;
 
-        sumAllBrownPaintSchool = sumAllBrownPaintClass * sumAllClass;
-        sumAllWhitePaintSchool = sumAllWhitePaintClass * sumAllClass;
         System.out.println("В школе, где " + sumAllClass + " классов ,нужно " + sumAllWhitePaintSchool + " банок белой краски и " + sumAllBrownPaintSchool + " банок коричневой краски.");
 
         //Спортсмены следят за своим весом и тщательно относятся к тому, что и сколько они съедают.
@@ -96,17 +92,19 @@ public class Main {
         //Результат в граммах и килограммах напечатайте в консоль.
 
         int banana = 5;
-        int milk = 200;
+        int milkOne = 105;
+        int milkTwo = 105;
         int iceCream1 = 100;
         int iceCream2 = 100;
         int eggs = 4;
 
-        banana = 5 * 80;
-        milk = 200 + 10;
         eggs = 4 * 70;
+        banana = 5 * 80;
+        int milk = milkOne+milkTwo;
         int iceCream = iceCream2 + iceCream1;
         int shakeCocktailGrams = banana + milk + eggs + iceCream;
-        float shakeCocktailKg = shakeCocktailGrams / 1000;
+        int shakeCocktailKg = shakeCocktailGrams / 1000;
+
         System.out.println(shakeCocktailGrams + " граммы ");
         System.out.println(shakeCocktailKg + " кг ");
 
